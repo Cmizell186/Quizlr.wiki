@@ -1,3 +1,6 @@
+# MVP Feature list
+(Project name), an educational app, is a website for users to study and practice by creating Quizzes and Flash Cards
+
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo login to interact with the site.
