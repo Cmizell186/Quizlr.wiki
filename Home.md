@@ -2,7 +2,7 @@ Welcome to the chris-captstone-project wiki!
 This (project name here) is a clone of Quizzlet!
 
 
-## [DB Schema](https://github.com/Cmizell186/chris-captstone-project/wiki/Database-Schema)
+## [DB Schema & Backend Routes](https://github.com/Cmizell186/chris-captstone-project/wiki/Database-Schema)
 - Database Schema, for (Project name) PostgreSQL 
 
 ## [MVP Feature List](https://github.com/Cmizell186/chris-captstone-project/wiki/MVP-Feature-List)
