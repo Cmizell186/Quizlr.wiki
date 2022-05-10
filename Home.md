@@ -3,4 +3,7 @@ This (project name here) is a clone of Quizzlet!
 
 
 ## [DB Schema](https://github.com/Cmizell186/chris-captstone-project/wiki/Database-Schema)
-- Database Schema, for projects PostgreSQL 
+- Database Schema, for (Project name) PostgreSQL 
+
+## [MVP Feature List](https://github.com/Cmizell186/chris-captstone-project/wiki/MVP-Feature-List)
+- MVP Features of (Project name)
