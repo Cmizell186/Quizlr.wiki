@@ -7,3 +7,6 @@ This (project name here) is a clone of Quizzlet!
 
 ## [MVP Feature List](https://github.com/Cmizell186/chris-captstone-project/wiki/MVP-Feature-List)
 - MVP Features of (Project name)
+
+## [Wireframes & Frontend Routes](https://github.com/Cmizell186/chris-captstone-project/wiki/Wireframes-&-Front-End-Routes)
+- Frontend Routes with Wireframes of (Project name)
